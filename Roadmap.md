@@ -3,6 +3,11 @@ This page should give a rough overview of current ideas about the future develop
 
 # Future Releases
 
+## Cleanup
+- [v0.1.1](https://github.com/MatthiasScholz/cos/projects/1)
+- update of core components ( nomad, consul, fabio )
+- solving major issues
+
 ## Terraform 0.12 Migration
 - migration from terraform 0.11.x to 0.12.x
 
