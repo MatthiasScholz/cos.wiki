@@ -1,6 +1,8 @@
 # Overview
 
-This page should line out testing concepts applied in this project.
+This page should line out testing concepts applied in this project. It is my ( Matthias ) personal opinion based on my current state of knowledge and sensitivities.
+
+Current suggestion to start testing this infrastructure project is: terratest.
 
 # Evaluation
 
@@ -18,6 +20,12 @@ Made for terraform.
 
 It is golang.
 
+Test have to be written in golang and hence can make use of the language toolset and libraries.
+
+### Conclusion
+
+Organizing a golang project might be a bit more work, but toolset and libraries are powerful.
+And of course writing golang is fun. ;)
 
 ## Kitchen-Terraform
 
@@ -40,7 +48,5 @@ Kitchen.CI was made to evaluate Chef infrastructure definition.
 ### Conclusion
 
 From my perspective the setup is too complicated hence the maintenance will be complicated too.
-
 A tool made for Chef made fit for terraform - this does not sound like a straight forward solution.
-
 For now ( 2019-06-20 ) Kitchen-Terraform does not seem the right fit for this project.
