@@ -6,6 +6,19 @@ This page should line out testing concepts applied in this project.
 
 First step is to pick a powerful, but easy to use and setup testing framework.
 
+## Terratest
+
+* https://github.com/gruntwork-io/terratest
+
+A go library to write tests for terraform, packer and docker.
+
+### Evaluation
+
+Made for terraform.
+
+It is golang.
+
+
 ## Kitchen-Terraform
 
 There is a toolset to test infrastructure setups done with Chef. This plugin extends the test capabilities for terraform.
