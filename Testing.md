@@ -2,7 +2,7 @@
 
 This page should line out testing concepts applied in this project. It is my ( Matthias ) personal opinion based on my current state of knowledge and sensitivities.
 
-Current suggestion to start testing this infrastructure project is: terratest.
+Current suggestion to start testing this infrastructure project is: **terratest**.
 
 # Evaluation
 
