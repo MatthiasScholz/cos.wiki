@@ -22,6 +22,8 @@ It is golang.
 
 Test have to be written in golang and hence can make use of the language toolset and libraries.
 
+Has to run on real infrastructure. No pre-evaluation of terraform files.
+
 ### Conclusion
 
 Organizing a golang project might be a bit more work, but toolset and libraries are powerful.
