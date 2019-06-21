@@ -11,6 +11,7 @@ First step is to pick a powerful, but easy to use and setup testing framework.
 ## Terratest
 
 * https://github.com/gruntwork-io/terratest
+  * [package by package overview](https://github.com/gruntwork-io/terratest#package-by-package-overview)
 
 A go library to write tests for terraform, packer and docker.
 
