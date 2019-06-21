@@ -24,6 +24,8 @@ Test have to be written in golang and hence can make use of the language toolset
 
 Has to run on real infrastructure. No pre-evaluation of terraform files.
 
+* [Terratest in the context of other tools](https://github.com/gruntwork-io/terratest#how-terratest-compares-to-other-testing-tools)
+
 ### Conclusion
 
 Organizing a golang project might be a bit more work, but toolset and libraries are powerful.
