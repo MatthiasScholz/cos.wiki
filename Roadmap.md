@@ -11,6 +11,8 @@ This page should give a rough overview of current ideas about the future develop
 ## Terraform 0.12 Migration
 - migration from terraform 0.11.x to 0.12.x
 
+  - `terraform 0.12checklist`
+
 ## Testing
 - automate execution of examples
 - static code analysis for terraform
