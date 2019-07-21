@@ -35,7 +35,7 @@ A general template shall be used:
    2. _Included Versions_ of terraform, nomad, consul, fabio
    3. _Release Branch_
 2. _Conclusion_
-3. _Disclaimer_
+3. _DISCLAIMER_
 
 Each release shall contain release notes lining out the nature of this release, for example motivating and description of outstanding changes. It should become clear what to expect from this release.
 
