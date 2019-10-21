@@ -40,3 +40,13 @@ A general template shall be used:
 Each release shall contain release notes lining out the nature of this release, for example motivating and description of outstanding changes. It should become clear what to expect from this release.
 
 Furthermore a reference to the release branch has to be added.
+
+## How to create releases?
+
+In general release are created via the build in Github functionality.
+Furthermore,
+1. Create the release and the tag using the Github [build-in functionality](https://github.com/MatthiasScholz/cos/releases) via "Draft a new release".
+1. Chose appropriate version as mentioned in the previous section of this page.
+1. Fill out release notes as mentioned in the previous section of this page.
+1. Create the release branch.
+1. Update the release page with the release branch reference.
