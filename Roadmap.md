@@ -22,3 +22,6 @@ This page should give a rough overview of current ideas about the future develop
 
 ## Security
 - COS UIs access management ( nomad, consul, fabio, grafana, kibana, ... )
+
+## Spot Instance Support
+- https://github.com/hashicorp/terraform-aws-nomad/pull/20
