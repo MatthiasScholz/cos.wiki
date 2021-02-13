@@ -1,7 +1,7 @@
 # Releasing
 
 This pages describes the release strategy for this repository.
-The creation of release is automated and described [here](_docs/release.md).
+The creation of release is automated and described the repository __docs/release.md_.
 
 ## Versioning
 
@@ -30,7 +30,7 @@ Tags are used because this is the general way of releasing fixed repository stat
 
 ### Release Notes
 
-The release notes are put in a template to ease the use: [CHANGELOG.template.md](_docs/changelogs/CHANGELOG.template.md).
+The release notes are put in a template as part of the repository to ease the use: __docs/changelogs/CHANGELOG.template.md_.
 
 A general template shall be used:
 1. Overview
