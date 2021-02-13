@@ -1,6 +1,7 @@
 # Releasing
 
 This pages describes the release strategy for this repository.
+The creation of release is automated and described [here](_docs/release.md).
 
 ## Versioning
 
@@ -28,6 +29,8 @@ Releases branches are used because some CI/CD systems do not support tags as an 
 Tags are used because this is the general way of releasing fixed repository states.
 
 ### Release Notes
+
+The release notes are put in a template to ease the use: [CHANGELOG.template.md](_docs/changelogs/CHANGELOG.template.md).
 
 A general template shall be used:
 1. Overview
